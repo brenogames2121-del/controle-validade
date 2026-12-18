@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441814562602",
+    "project_id": "controle-validade-ff04e",
+    "storage_bucket": "controle-validade-ff04e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441814562602:android:d096ac9d3e91e4481e9053",
+        "android_client_info": {
+          "package_name": "br.com.validade.controle_validade"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhmHr0vJ0g5bNipw434y0NL-q9V4pPrnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
